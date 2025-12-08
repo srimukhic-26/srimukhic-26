@@ -19,9 +19,9 @@ Welcome! I’m a high school student at Mountain House High School, blending cre
 
 ### 🧑‍💻 Tech Stack
 
-| Python | Java | C++ | C | JavaScript | HTML | CSS |
-|:------:|:----:|:---:|:-:|:---------:|:----:|:---:|
-|   ✔️   |  ✔️  | ✔️  | ✔️|    ✔️     |  ✔️  | ✔️  |
+| Python | Java | C++ | JavaScript | HTML | CSS |
+|:------:|:----:|:---:|:---------:|:----:|:---:|
+|   ✔️   |  ✔️  | ✔️   |    ✔️     |  ✔️  | ✔️  |
 
 ---
 
